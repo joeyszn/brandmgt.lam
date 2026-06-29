@@ -76,13 +76,14 @@
    /* BIG diagonal stripe */
     .cover-stripe {
       position: absolute;
-      width: 120%; height: 350px;
+      width: 120%; height: 200px;
       background: var(--orange-radial);
       top: 150px; left: -10%;
-      /* transform: rotate(-4deg); */
+      transform: rotate(-4deg);
       z-index: 1;
       border-top: var(--border-thick);
       border-bottom: var(--border-thick);
+      border-color: var(--orange-dark);
     }
    
    @media (min-width: 794px) {
@@ -91,14 +92,14 @@
    
    .cover-top {
      position: relative; z-index: 2;
-     padding: 24px 20px 0;
+     padding: 24px 20px 24px 20px;
      display: flex;
      align-items: center;
      gap: 12px;
    }
    
    @media (min-width: 794px) {
-     .cover-top { padding: 48px 52px 0; gap: 20px; }
+     .cover-top { padding: 48px 52px 48px 52px; gap: 20px; }
    }
    
     .cover-logo-wrap {
@@ -143,29 +144,31 @@
      .cover-org span { font-size: 11px; letter-spacing: 2px; margin-top: 4px; }
    }
    
-   .cover-hero {
-     position: relative; z-index: 2;
-     padding: 40px 20px 0;
-     flex: 1;
-     display: flex;
-     flex-direction: column;
-     justify-content: center;
-   }
+    .cover-hero {
+      position: relative; z-index: 2;
+      background: var(--orange-radial);
+      padding: 40px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 60vh;
+    }
    
-   @media (min-width: 794px) {
-     .cover-hero { padding: 60px 52px 0; }
-   }
+    @media (min-width: 794px) {
+      .cover-hero { padding: 60px 52px; }
+    }
    
     .cover-label {
       display: inline-block;
       background: var(--orange-radial);
-      color: var(--black);
+      color: var(--white);
       font-size: 10px;
       font-weight: 800;
       letter-spacing: 2px;
       text-transform: uppercase;
       padding: 5px 12px;
-      border: 2px solid var(--black);
+      border: 2px solid var(--white);
       margin-bottom: 16px;
     }
    
@@ -173,35 +176,35 @@
       .cover-label { font-size: 11px; letter-spacing: 4px; padding: 6px 16px; margin-bottom: 24px; }
    }
    
-   .cover-title {
-     font-size: 48px;
-     font-weight: 800;
-     line-height: 1;
-     letter-spacing: -1px;
-     color: var(--white);
-     text-transform: uppercase;
-   }
+    .cover-title {
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -1px;
+      color: var(--white);
+      text-transform: uppercase;
+    }
    
    @media (min-width: 794px) {
      .cover-title { font-size: 86px; line-height: 0.9; letter-spacing: -3px; }
    }
    
-   .cover-title .accent { color: var(--orange); }
+    .cover-title .accent { color: var(--orange-darker); }
    
-   .cover-sub {
-     font-size: 18px;
-     font-weight: 300;
-     color: #ffffff;
-     letter-spacing: 3px;
-     text-transform: uppercase;
-     margin-top: 12px;
-     border-top: 1px solid #ffffff;
-     padding-top: 12px;
-   }
+    .cover-sub {
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--white);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: 12px;
+      border-top: 1px solid white;
+      padding-top: 12px;
+    }
    
-   @media (min-width: 794px) {
-     .cover-sub { font-size: 28px; letter-spacing: 6px; margin-top: 18px; border-top: 2px solid #333; padding-top: 16px; }
-   }
+    @media (min-width: 794px) {
+      .cover-sub { font-size: 28px; letter-spacing: 6px; margin-top: 18px; border-top: 2px solid rgba(0,0,0,0.2); padding-top: 16px; }
+    }
    
     .cover-bottom {
       position: relative;
@@ -226,27 +229,27 @@
      }
    }
    
-   .cover-tagline {
-     font-size: 12px;
-     font-weight: 700;
-     letter-spacing: 1px;
-     text-transform: uppercase;
-     color: var(--black);
-     text-align: center;
-   }
+    .cover-tagline {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--white);
+      text-align: center;
+    }
    
    @media (min-width: 794px) {
      .cover-tagline { font-size: 14px; letter-spacing: 2px; text-align: left; }
    }
    
-   .cover-year {
-     font-size: 48px;
-     font-weight: 800;
-     line-height: 1;
-     color: var(--black);
-     opacity: 0.15;
-     letter-spacing: -2px;
-   }
+    .cover-year {
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--white);
+      opacity: 0.15;
+      letter-spacing: -2px;
+    }
    
    @media (min-width: 794px) {
      .cover-year { font-size: 72px; letter-spacing: -4px; }
@@ -356,16 +359,15 @@
      .ph-title { font-size: 11px; letter-spacing: 3px; }
    }
 
-   .ph-pg {
-     font-size: 10px;
-     font-weight: 700;
-     letter-spacing: 1px;
-     color: #555;
-     background: var(--orange);
-     color: var(--black);
-     padding: 3px 10px;
-     border: 2px solid var(--black);
-   }
+    .ph-pg {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--white);
+      background: var(--orange);
+      padding: 3px 10px;
+      border: 2px solid var(--black);
+    }
    
    @media (min-width: 794px) {
      .ph-pg { font-size: 11px; letter-spacing: 2px; padding: 4px 12px; }
@@ -393,26 +395,26 @@
      }
    }
    
-   .section-band h2 {
-     font-size: 24px;
-     font-weight: 800;
-     text-transform: uppercase;
-     letter-spacing: -0.5px;
-     color: var(--black);
-     line-height: 1;
-   }
+    .section-band h2 {
+      font-size: 24px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+      color: var(--white);
+      line-height: 1;
+    }
    
    @media (min-width: 794px) {
      .section-band h2 { font-size: 32px; }
    }
    
-   .section-band .band-num {
-     font-size: 32px;
-     font-weight: 800;
-     color: var(--black);
-     opacity: 0.35;
-     line-height: 1;
-   }
+    .section-band .band-num {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--white);
+      opacity: 0.5;
+      line-height: 1;
+    }
    
    @media (min-width: 794px) {
      .section-band .band-num { font-size: 48px; }
@@ -491,7 +493,7 @@
 
    /* ── STAT BOXES ── */
     .stat-box {
-      border: var(--border-thick);
+      border: var(--border);
       padding: 16px;
       background: var(--white);
       position: relative;
@@ -515,13 +517,14 @@
      .stat-box h3 { font-size: 13px; letter-spacing: 2px; margin-bottom: 8px; }
    }
    
-   .stat-box.filled h3 { color: var(--black); }
-   .stat-box p {
-     font-size: 12px;
-     font-weight: 500;
-     line-height: 1.5;
-     color: var(--black);
-   }
+    .stat-box.filled h3 { color: var(--white); }
+    .stat-box.filled p { color: var(--white); }
+    .stat-box p {
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--black);
+    }
    
    @media (min-width: 794px) {
      .stat-box p { font-size: 14px; line-height: 1.6; }
@@ -534,7 +537,8 @@
    }
    
    @media (min-width: 794px) {
-     .stat-box .icon { font-size: 28px; margin-bottom: 10px; }
+     .stat-box.filled .icon { color: var(--white); }
+    .stat-box .icon { font-size: 28px; margin-bottom: 10px; }
    }
 
    /* ── ROLE CARD ── */
@@ -562,14 +566,15 @@
      .role-card-header { padding: 16px 24px; gap: 16px; }
    }
    
-    .role-card-header .role-icon {
-      font-size: 20px;
-      width: 40px; height: 40px;
-      background: var(--orange-radial);
-      border: 2px solid var(--black);
+     .role-card-header .role-icon {
+       font-size: 20px;
+       width: 40px; height: 40px;
+       background: var(--orange-radial);
+       border: 2px solid var(--black);
+       color: var(--white);
        display: flex; align-items: center; justify-content: center;
        flex-shrink: 0;
-     }
+      }
    
    @media (min-width: 794px) {
       .role-card-header .role-icon { font-size: 28px; width: 52px; height: 52px; border: 3px solid var(--black); }
@@ -698,17 +703,18 @@
      .struct-top { margin-bottom: 20px; }
    }
    
-   .struct-box {
-     display: inline-block;
-      background: var(--orange-radial);
+    .struct-box {
+      display: inline-block;
+      background: var(--orange);
       border: 2px solid var(--white);
-     padding: 8px 16px;
-     font-size: 11px;
-     font-weight: 800;
-     text-transform: uppercase;
-     letter-spacing: 0.5px;
-     color: var(--black);
-   }
+      box-shadow: 3px 3px 0 var(--orange-dark);
+      padding: 8px 16px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--white);
+    }
    
    @media (min-width: 794px) {
       .struct-box { padding: 10px 24px; font-size: 13px; letter-spacing: 1px; border: 3px solid var(--white); }
@@ -809,7 +815,8 @@
    
    .value-item:last-child { border-bottom: none; }
     .value-item:nth-child(odd) { background: var(--orange-radial); }
-   .value-item:nth-child(even) { background: var(--black); color: var(--white); }
+    .value-item:nth-child(odd) .vi-icon { color: var(--white); }
+    .value-item:nth-child(even) { background: var(--black); color: var(--white); }
    .value-item .vi-icon {
      font-size: 20px;
      margin-bottom: 6px;
@@ -820,16 +827,17 @@
      .value-item .vi-icon { font-size: 24px; margin-bottom: 8px; }
    }
    
-   .value-item h4 {
-     font-size: 10px;
-     font-weight: 800;
-     text-transform: uppercase;
-     letter-spacing: 1px;
-     line-height: 1.2;
-   }
+    .value-item h4 {
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      line-height: 1.2;
+      color: var(--white);
+    }
    
    @media (min-width: 794px) {
-     .value-item h4 { font-size: 11px; letter-spacing: 1.5px; }
+     .value-item h4 { font-size: 14px; letter-spacing: 1.5px; }
    }
 
 /* ── CONTACT FOOTER ── */
@@ -881,13 +889,14 @@
    
    .contact-footer .cf-tag {
      background: var(--orange);
-     color: var(--black);
-     font-size: 11px;
-     font-weight: 800;
-     letter-spacing: 1px;
-     text-transform: uppercase;
-     padding: 6px 16px;
-     border: 2px solid var(--black);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: var(--orange);
+      padding: 3px 10px;
+      border: 2px solid var(--black);
    }
    
    @media (min-width: 794px) {
@@ -963,10 +972,12 @@
      .sub-divider span { font-size: 12px; letter-spacing: 3px; padding: 4px 12px; }
    }
 
-   @media print {
-     body { background: white; }
-     .page { margin: 0; page-break-after: always; width: 100%; }
-   }
+    @media print {
+      body { background: white; }
+      .page { margin: 0; page-break-after: always; width: 100%; }
+    }
+
+    .ph { color: var(--white); }
 </style>
 </head>
 <body>
@@ -1045,17 +1056,17 @@
 
       <div class="three-col">
         <div class="stat-box">
-          <span class="icon"><i class="ph ph-target"></i></span>
+          <span class="icon"><i class="ph ph-target" style="color: var(--black);"></i></span>
           <h3>Mission</h3>
           <p>Maintain and elevate church standards through excellence, creativity, and divine purpose.</p>
         </div>
         <div class="stat-box">
-          <span class="icon"><i class="ph ph-globe"></i></span>
+          <span class="icon"><i class="ph ph-globe" style="color: var(--black);"></i></span>
           <h3>Scope</h3>
           <p>All service experiences across LAM — visual identity, digital presence, fashion, and brand culture.</p>
         </div>
         <div class="stat-box">
-          <span class="icon"><i class="ph ph-sparkle"></i></span>
+          <span class="icon"><i class="ph ph-sparkle" style="color: var(--black);"></i></span>
           <h3>Standard</h3>
           <p>Excellence is not a goal — it is a <em>lifestyle</em>. Every service must be a masterpiece.</p>
         </div>
@@ -1065,7 +1076,7 @@
 
       <div class="values-strip">
         <div class="value-item">
-          <span class="vi-icon"><i class="ph ph-fire"></i></span>
+          <span class="vi-icon"><i class="ph ph-sparkle"></i></span>
           <h4>Excellence</h4>
         </div>
         <div class="value-item">
@@ -1081,8 +1092,8 @@
           <h4>Faith-Driven</h4>
         </div>
         <div class="value-item">
-          <span class="vi-icon"><i class="ph ph-eye"></i></span>
-          <h4>Keen Observation</h4>
+          <span class="vi-icon"><i class="ph ph-dress"></i></span>
+          <h4>Modesty</h4>
         </div>
       </div>
 
@@ -1162,28 +1173,28 @@
       <div class="sub-divider"><span>Sub-Unit Roles at a Glance</span></div>
 
       <div class="two-col">
-        <div class="stat-box filled">
-          <h3><i class="ph ph-paint-brush"></i> Brand Identity &amp; Strategy</h3>
+        <div class="stat-box">
+          <h3><i class="ph ph-paint-brush" style="color: var(--black);"></i> Brand Identity &amp; Strategy</h3>
           <p>Owns the visual and strategic direction of LAM's brand — logos, color systems, brand guidelines, and long-term positioning.</p>
         </div>
         <div class="stat-box">
-          <h3><i class="ph ph-device-mobile"></i> Content &amp; Social Media</h3>
+          <h3><i class="ph ph-device-mobile" style="color: var(--black);"></i> Content &amp; Social Media</h3>
           <p>Manages LAM's digital presence — crafting content calendars, publishing posts, growing community engagement across all platforms.</p>
         </div>
         <div class="stat-box">
-          <h3><i class="ph ph-desktop"></i> Graphic &amp; Product Design</h3>
+          <h3><i class="ph ph-desktop" style="color: var(--black);"></i> Graphic &amp; Product Design</h3>
           <p>Creates visual assets — flyers, presentations, church gifts, merchandise, and multimedia materials for services and events.</p>
         </div>
-        <div class="stat-box filled">
-          <h3><i class="ph ph-pen"></i> Blogging &amp; Copywriting</h3>
+        <div class="stat-box">
+          <h3><i class="ph ph-pen" style="color: var(--black);"></i> Blogging &amp; Copywriting</h3>
           <p>Produces written content that communicates LAM's message with clarity — articles, devotionals, press releases, and web copy.</p>
         </div>
-        <div class="stat-box filled">
-          <h3><i class="ph ph-t-shirt"></i> Fashion Police</h3>
+        <div class="stat-box">
+          <h3><i class="ph ph-t-shirt" style="color: var(--black);"></i> Fashion Police</h3>
           <p>Upholds dress code standards, curates ministry uniforms, and ensures all personnel reflect the image of excellence at every service.</p>
         </div>
         <div class="stat-box">
-          <h3><i class="ph ph-star"></i> Makeup Artists</h3>
+          <h3><i class="ph ph-star" style="color: var(--black);"></i> Makeup Artists</h3>
           <p>Provides professional makeup services for service participants, media production, and special ministry events.</p>
         </div>
       </div>
@@ -1366,9 +1377,9 @@
     </div>
 
     <div class="contact-footer">
-      <div><div class="cf-label">Where Fashion Meets Faith</div><div class="cf-val">Where Creativity Meets Purpose</div></div>
+      <div><div class="cf-label">Faith, Excellence & Modesty</div><div class="cf-val">Where Creativity Meets Purpose</div></div>
       <div><div class="cf-label">Where Innovation Meets</div><div class="cf-val">Inspiration</div></div>
-      <div class="cf-tag">Unleash Your Passion</div>
+      <div class="cf-tag">Unleash Your Creativity</div>
     </div>
   </div>
 </div>
